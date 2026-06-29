@@ -1,0 +1,36 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+
+# Packaged builds and large deliverables
+Packaged/
+*.apk
+*.aab
+*.obb
+
+# Generated Android packaging output
+Build/Android/src/
+Build/Android_ASTC/
+
+# Visual Studio / Rider user files
+*.sln.DotSettings.user
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.rsuser
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
